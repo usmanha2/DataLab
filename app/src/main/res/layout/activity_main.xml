@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnLight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lab 7.2: Light" />
+
+    <Button
+        android:id="@+id/btnLevel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lab 7.3: Level and compass" />
+
+    <Button
+        android:id="@+id/btnLogger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lab 7.4: Data logger" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp" />
+    </ScrollView>
+</LinearLayout>
